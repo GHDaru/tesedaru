@@ -20,7 +20,7 @@
         --surface: #ffffff;
         --ink: #11201a;
         --muted: #55665f;
-        --faint: #8a9a93;
+        --faint: #63716b;
         --rule: #cfdad4;
         --green: #004f38;
         --green-soft: #e2ede8;
@@ -93,24 +93,24 @@
       .spec.small { font-size: 48px; padding: 16px 28px; }
       svg text { font-family: var(--sans); }
       /* capa */
-      #s01 .kicker { position: absolute; left: 120px; top: 120px; font: 700 28px/1 var(--mono); letter-spacing: 0.1em; text-transform: uppercase; color: var(--green); }
-      #s01 h1 { position: absolute; left: 120px; top: 180px; width: 1000px; font: 700 76px/1.1 var(--serif); color: var(--green); text-wrap: balance; }
-      #s01 .t2 { position: absolute; left: 120px; top: 480px; width: 1000px; font: 600 40px/1.25 var(--serif); }
-      #s01 .t3 { position: absolute; left: 120px; top: 600px; width: 1000px; font: 400 32px/1.3 var(--sans); color: var(--muted); }
-      #s01 .who { position: absolute; left: 120px; top: 760px; width: 1080px; font: 400 32px/1.45 var(--sans); }
+      #s01 .kicker { position: absolute; left: 120px; top: 96px; font: 700 28px/1 var(--mono); letter-spacing: 0.1em; text-transform: uppercase; color: var(--green); }
+      #s01 h1 { position: absolute; left: 120px; top: 150px; width: 960px; font: 700 88px/1.06 var(--serif); color: var(--green); text-wrap: balance; }
+      #s01 .t2 { position: absolute; left: 120px; top: 545px; width: 960px; font: 600 40px/1.25 var(--serif); }
+      #s01 .t3 { position: absolute; left: 120px; top: 655px; width: 960px; font: 400 36px/1.3 var(--sans); color: var(--muted); }
+      #s01 .who { position: absolute; left: 120px; top: 755px; width: 975px; font: 400 36px/1.4 var(--sans); }
       #s01 .who b { font-size: 40px; }
       #s01 img { position: absolute; right: 120px; top: 150px; height: 780px; width: auto; border: 2px solid var(--rule); box-shadow: 0 12px 40px rgba(17, 32, 26, 0.12); }
       #s01 .band { position: absolute; left: 0; right: 0; bottom: 0; height: 24px; background: var(--green); }
       /* barra de anatomia do erro */
       .stack { display: flex; height: 110px; border-radius: 10px; overflow: hidden; }
-      .stack div { display: flex; align-items: center; justify-content: center; color: #fff; font: 700 34px/1 var(--mono); }
-      .legend { display: grid; grid-template-columns: 1fr 1fr; gap: 18px 48px; margin-top: 34px; font-size: 32px; }
+      .stack div { display: flex; align-items: center; justify-content: center; color: #fff; font: 700 36px/1 var(--mono); }
+      .legend { display: grid; grid-template-columns: 1fr 1fr; gap: 18px 48px; margin-top: 34px; font-size: 36px; }
       .legend span.sw { display: inline-block; width: 26px; height: 26px; border-radius: 5px; margin-right: 14px; vertical-align: -3px; }
       /* barras do gate */
       .bars { display: grid; gap: 16px; position: relative; }
-      .bar { display: grid; grid-template-columns: 330px 1fr; align-items: center; font-size: 34px; }
+      .bar { display: grid; grid-template-columns: 330px 1fr; align-items: center; font-size: 36px; }
       .bar .track { position: relative; height: 56px; }
-      .bar .fill { height: 56px; background: var(--rule); border-radius: 0 8px 8px 0; display: flex; align-items: center; justify-content: flex-end; padding-right: 16px; font: 600 32px/1 var(--mono); }
+      .bar .fill { height: 56px; background: var(--rule); border-radius: 0 8px 8px 0; display: flex; align-items: center; justify-content: flex-end; padding-right: 16px; font: 600 36px/1 var(--mono); }
       .bar .fill.used { background: var(--blue); color: #fff; }
       .bar .fill.role { background: var(--green); color: #fff; }
       .gate { position: absolute; top: -20px; bottom: -20px; border-left: 5px dashed var(--fail); }
@@ -128,22 +128,22 @@
         "slides": [
           { "sceneId": "s01", "notes": "[0:30 | acumulado 0:30] Cumprimente a banca: 'Bom dia. Vou apresentar a tese Aprendizado Ativo com Modelos de Linguagem para Textos Curtos em Português. A proposta é o FALCO, um framework que reduz o custo de rotular.' Respire. Não leia o slide." },
           { "sceneId": "s02", "notes": "[1:30 | 2:00] Leia CERV BRAHMA LT 350ML em voz alta. Pouco contexto, abreviação, caixa alta, e 621 classes com cauda longa. Feche com: por isso o Macro F1 é implacável e a partida a frio é crítica. As duas ideias voltam depois." },
-          { "sceneId": "s03", "notes": "[1:30 | 3:30] A frase que a banca precisa reter: o gargalo não é o modelo, é o rótulo. Explique a partida a frio devagar: sem rótulo, o modelo não sabe o que é informativo. Transição: LLMs mexem justamente nessa fase." },
+          { "sceneId": "s03", "notes": "[1:30 | 3:30] PODE CORTAR se faltar tempo. A frase que a banca precisa reter: o gargalo não é o modelo, é o rótulo. Explique a partida a frio devagar: sem rótulo, o modelo não sabe o que é informativo. Transição: LLMs mexem justamente nessa fase." },
           { "sceneId": "s04", "notes": "[1:30 | 5:00] Não faça revisão de literatura falada. ActiveLLM e Zhang tratam partes. O que falta é a formulação para português e texto curto, com cada componente validado. Esta tese se posiciona nesse espaço." },
           { "sceneId": "s05", "fragments": [40.5, 41.5], "notes": "[2:30 | 7:30] Leia a pergunta. Depois clique para o critério e diga: fixado antes, no pré-registro. Três condições: no máximo 15% da população, 95% da acurácia do pool inteiro, e vencer aleatória e incerteza com significância. Acurácia é a métrica do critério; Macro F1 é robustez. Isso volta no slide 21." },
           { "sceneId": "s06", "notes": "[1:30 | 9:00] Mapa rápido dos quatro pilares. Cada um tem pergunta própria e alimenta o seguinte. LCE e a biblioteca activelearning são transversais." },
           { "sceneId": "s07", "notes": "[2:30 | 11:30] Caminhe pelo diagrama da esquerda para a direita: pool, Fase 1 com DRI-SL, Fase 2 com incerteza e classificador leve, parada por estagnação, classificador forte uma vez no fim. Aponte os oráculos embaixo, em papéis de custo crescente, decididos pelo gate. Frase central: o diferencial não é uma estratégia nova, é disciplina de medição." },
           { "sceneId": "s08", "notes": "[1:30 | 13:00] Destaque a auditoria do gabarito: 719 descrições com rótulo em conflito, retiradas na versão corrigida. E a deduplicação antes do particionamento, que evita vazamento. A população reservada de 177.490 é onde o veredito é medido." },
           { "sceneId": "s09", "hotspots": [{ "id": "h-r3", "label": "Instrumentação estatística", "target": "r3", "region": { "x": 56.25, "y": 90.74, "w": 24.48, "h": 5.56 } }], "notes": "[1:30 | 14:30] Frase-assinatura: nenhum número sem artefato rastreável. Dois níveis de classificador: o leve explora em escala, o forte julga a hipótese fora do laço. Se perguntarem dos testes, o botão abre a reserva R3." },
-          { "sceneId": "s10", "notes": "[1:00 | 15:30] Este slide é a bússola dos próximos 30 minutos. Cada linha é um bloco de resultados, nesta ordem." },
+          { "sceneId": "s10", "notes": "[1:00 | 15:30] PODE CORTAR se faltar tempo. Este slide é a bússola dos próximos 30 minutos. Cada linha é um bloco de resultados, nesta ordem." },
           { "sceneId": "s11", "notes": "[2:00 | 17:30] O número que fica: 6,4 p.p. de variação só pelo sorteio em L0 = 100. O mecanismo é cobertura de classes. Feche: se a composição importa tanto, construir o L0 é a alavanca antes de existir rótulo. Isso prepara o DRI-SL." },
           { "sceneId": "s12", "fragments": [110.5, 111.5], "hotspots": [{ "id": "h-r4", "label": "DRI-SL em detalhe", "target": "r4", "region": { "x": 56.25, "y": 90.74, "w": 24.48, "h": 5.56 } }], "notes": "[3:00 | 20:30] Slide forte. O DRI-SL não usa nenhum rótulo e supera o melhor indivíduo de um AG que gastou 2.000 avaliações supervisionadas por cenário. Deixe pousar. Clique: a reexecução anticircularidade mostrou o AG inflado em até 6,3 p.p., então a comparação é conservadora." },
           { "sceneId": "s13", "notes": "[2:30 | 23:00] Três mensagens. Platô de 77 a 83% em 621 classes. Custo de zero a 0,92 dólar por mil rótulos. E o v4-flash entrega 95% da acurácia do melhor por 8,5% do custo: escolher oráculo é decisão de engenharia. Aponte o nemotron grátis, que volta no ciclo executado." },
-          { "sceneId": "s14", "hotspots": [{ "id": "h-r5", "label": "Ablação de prompt", "target": "r5", "region": { "x": 56.25, "y": 90.74, "w": 24.48, "h": 5.56 } }], "notes": "[1:30 | 24:30] Quase metade do erro é convenção do catálogo, não ignorância do produto: irmãs que dividem palavra e classes guarda-chuva. O LLM é melhor nas classes raras. Diga as duas ressalvas do Macro F1 sem pressa: suporte por classe diferente e 795 contra 621 classes. A margem é limite superior." },
+          { "sceneId": "s14", "hotspots": [{ "id": "h-r5", "label": "Ablação de prompt", "target": "r5", "region": { "x": 56.25, "y": 90.74, "w": 24.48, "h": 5.56 } }], "notes": "[1:30 | 24:30] PODE CORTAR se faltar tempo. Quase metade do erro é convenção do catálogo, não ignorância do produto: irmãs que dividem palavra e classes guarda-chuva. O LLM é melhor nas classes raras. Diga as duas ressalvas do Macro F1 sem pressa: suporte por classe diferente e 795 contra 621 classes. A margem é limite superior." },
           { "sceneId": "s15", "notes": "[2:00 | 26:30] O achado metodológico: a medição é parte do método. Os 6,8% de falsos erros com saída livre, e o mesmo modelo divergindo de si mesmo entre provedores. Costuma render pergunta: esteja pronto para dizer que o enum com validação estrita é o modo de produção." },
           { "sceneId": "s16", "notes": "[1:30 | 28:00] Nenhum oráculo passa de 85%, então o cenário central é aprendizado com rótulo ruidoso. A configuração derivada é v4-flash como Inicial e v4-pro como Avançado. Diga com clareza: o ciclo executado usou o nemotron gratuito. A banca vai perguntar, e a resposta já está na tela." },
-          { "sceneId": "s17", "hotspots": [{ "id": "h-r7", "label": "O que é a LCE", "target": "r7", "region": { "x": 56.25, "y": 90.74, "w": 24.48, "h": 5.56 } }], "notes": "[1:30 | 29:30] Com oráculo perfeito, toda estratégia de incerteza vence a aleatória em 8 de 8 sementes; p = 0,0078 é o mínimo possível com oito pares. Com 621 classes, as de margem superam a entropia." },
-          { "sceneId": "s18", "notes": "[1:30 | 31:00] A vantagem da entropia sobrevive até 40% de ruído. A retenção é igual nas duas estratégias. O desenho é pessimista: ruído uniforme, enquanto o ruído real é estruturado. Os oráculos reais ficam entre 0,17 e 0,23." },
+          { "sceneId": "s17", "hotspots": [{ "id": "h-r7", "label": "O que é a LCE", "target": "r7", "region": { "x": 56.25, "y": 90.74, "w": 24.48, "h": 5.56 } }], "notes": "[1:30 | 29:30] PODE CORTAR se faltar tempo. Com oráculo perfeito, toda estratégia de incerteza vence a aleatória em 8 de 8 sementes; p = 0,0078 é o mínimo possível com oito pares. Com 621 classes, as de margem superam a entropia." },
+          { "sceneId": "s18", "notes": "[1:30 | 31:00] PODE CORTAR se faltar tempo. A vantagem da entropia sobrevive até 40% de ruído. A retenção é igual nas duas estratégias. O desenho é pessimista: ruído uniforme, enquanto o ruído real é estruturado. Os oráculos reais ficam entre 0,17 e 0,23." },
           { "sceneId": "s19", "notes": "[2:30 | 33:30] Três achados em escala. Entropia satura com cerca de metade dos rótulos da aleatória, e o teto dela fica acima do aleatório em 8 de 8 sementes no SGD. Rotular tudo pode piorar o Macro F1, porque a amostra ativa é mais balanceada que a natural. E a autoavaliação engana nos dois sentidos: por isso o FALCO exige conjunto reservado. Se perguntarem do DRI-SL-C: sobe o teto do SGD de 0,441 para 0,491, semente única, descritivo." },
           { "sceneId": "s20", "hotspots": [{ "id": "h-r2", "label": "Onde rodou", "target": "r2", "region": { "x": 56.25, "y": 90.74, "w": 24.48, "h": 5.56 } }], "notes": "[2:00 | 35:30] O juiz fica fora do laço: BERTimbau treinado uma vez por braço. Cada braço isola uma causa. O lote 16 foi um achado: com lote 128 tudo estava sub-treinado." },
           { "sceneId": "s21", "fragments": [200.5, 201.5], "hotspots": [{ "id": "h-r1", "label": "Por que lote 16", "target": "r1", "region": { "x": 56.25, "y": 90.74, "w": 24.48, "h": 5.56 } }], "notes": "[1:30 | 37:00] Leia a tabela. Clique e diga com calma: na configuração executada, a hipótese não se confirma. 0,705 contra 0,843. Não se desculpe: o valor está na decomposição, que vem agora." },
@@ -193,7 +193,7 @@
           <div class="col"><div class="label">Classes</div>621 categorias; a maior, <i>biscoito</i>, tem 5,7%, e centenas têm poucas dezenas</div>
         </div>
       </div>
-      <div class="src">Fonte: Cap. 2 (texto curto); Cap. 3 (dados); exemplos da Tab. 5.3</div>
+      <div class="src">Fonte: Song et al. (2014); Alsmadi e Gan (2019); Cap. 3; Tab. 5.3</div>
     </section>
 
     <section id="s03" class="slide" data-composition-id="s03" data-start="20" data-duration="10" data-label="O gargalo é o rótulo" data-width="1920" data-height="1080" data-track-index="0" data-no-timeline>
@@ -212,7 +212,7 @@
           </ul>
         </div>
       </div>
-      <div class="src">Fonte: Cap. 1, Problema de pesquisa</div>
+      <div class="src">Fonte: Cap. 1; Settles (2009); Zhang et al. (2022)</div>
     </section>
 
     <section id="s04" class="slide" data-composition-id="s04" data-start="30" data-duration="10" data-label="A lacuna" data-width="1920" data-height="1080" data-track-index="0" data-no-timeline>
@@ -252,12 +252,12 @@
       <h2 class="claim">Quatro pilares, e cada um alimenta o seguinte</h2>
       <div class="body">
         <div class="row" style="gap: 24px">
-          <div class="col card"><div class="label">Pilar 1</div><h3>Composição do conjunto inicial</h3><p class="muted" style="font-size: 32px">quanto o L0 importa</p></div>
-          <div class="col card"><div class="label">Pilar 2</div><h3>Partida a frio sem rótulos</h3><p class="muted" style="font-size: 32px">o algoritmo DRI-SL</p></div>
-          <div class="col card blue"><div class="label">Pilar 3</div><h3>LLM como oráculo</h3><p class="muted" style="font-size: 32px">acerto, custo e erro</p></div>
-          <div class="col card green"><div class="label">Pilar 4</div><h3>Framework integrado</h3><p class="muted" style="font-size: 32px">FALCO contra referências, mesmo orçamento</p></div>
+          <div class="col card"><div class="label">Pilar 1</div><h3>Composição do conjunto inicial</h3><p class="muted" style="font-size: 36px">quanto o L0 importa</p></div>
+          <div class="col card"><div class="label">Pilar 2</div><h3>Partida a frio sem rótulos</h3><p class="muted" style="font-size: 36px">o algoritmo DRI-SL</p></div>
+          <div class="col card blue"><div class="label">Pilar 3</div><h3>LLM como oráculo</h3><p class="muted" style="font-size: 36px">acerto, custo e erro</p></div>
+          <div class="col card green"><div class="label">Pilar 4</div><h3>Framework integrado</h3><p class="muted" style="font-size: 36px">FALCO contra referências, mesmo orçamento</p></div>
         </div>
-        <div class="card" style="margin-top: 36px; font-size: 34px"><b>Transversais:</b> a métrica LCE, de eficiência de curva de aprendizado, e a biblioteca <span class="mono">activelearning</span></div>
+        <div class="card" style="margin-top: 36px; font-size: 36px"><b>Transversais:</b> a métrica LCE, de eficiência de curva de aprendizado, e a biblioteca <span class="mono">activelearning</span></div>
       </div>
       <div class="src">Fonte: Cap. 1, Objetivos</div>
     </section>
@@ -412,7 +412,7 @@
           <tr><td>1.000</td><td><b>67,39%</b></td><td>62,20%</td><td>49,33%</td></tr>
           <tr><td>5.000</td><td><b>76,87%</b></td><td>74,13%</td><td>70,82%</td></tr>
         </table>
-        <p class="muted" style="font-size: 30px; margin-top: 14px">Acurácia, classificador PVBin. O AG gastou 2.000 avaliações supervisionadas por cenário.</p>
+        <p class="muted" style="font-size: 36px; margin-top: 14px">Acurácia, classificador PVBin. O AG gastou 2.000 avaliações supervisionadas por cenário.</p>
         <div id="s12-cons" class="frag card blue" style="margin-top: 28px">A comparação é <b>conservadora</b>: com protocolo anticircularidade, o AG estava inflado em até 6,3 p.p.</div>
       </div>
       <div class="src">Fonte: Tab. 4.2, Cap. 4</div>
@@ -486,7 +486,7 @@
           <div><span class="sw" style="background: #8eaedf"></span>predição é a classe guarda-chuva</div>
           <div><span class="sw" style="background: var(--rule)"></span>erro semântico genuíno; ≈ 2% rótulo raro ou inválido</div>
         </div>
-        <div class="card blue" style="margin-top: 34px; font-size: 32px">Macro F1 zero-shot ≈ 0,79 contra 0,70 do supervisionado leve. Ressalvas: suporte por classe diferente e 795 contra 621 classes. A margem é limite superior.</div>
+        <div class="card blue" style="margin-top: 34px; font-size: 36px">Macro F1 zero-shot ≈ 0,79 contra 0,70 do supervisionado leve. Ressalvas: suporte por classe diferente e 795 contra 621 classes. A margem é limite superior.</div>
       </div>
       <div class="src">Fonte: Cap. 5, RQ3 e Tab. 5.3; Cap. 6, síntese</div>
     </section>
@@ -497,15 +497,15 @@
       <div class="body row">
         <div class="col card">
           <div class="label">Formato da saída</div>
-          <p style="font-size: 34px">gpt-4o-mini, mesmas 1.000 instâncias, só troca a restrição de saída</p>
+          <p style="font-size: 36px">gpt-4o-mini, mesmas 1.000 instâncias, só troca a restrição de saída</p>
           <p class="mono" style="font-size: 64px; font-weight: 600; margin: 24px 0 8px">0,0% → 6,8%</p>
-          <p style="font-size: 34px">de rótulos inválidos sem <span class="mono">enum</span>: falsos erros de fraseado. Acurácia quase igual (61,3% e 60,5%)</p>
+          <p style="font-size: 36px">de rótulos inválidos sem <span class="mono">enum</span>: falsos erros de fraseado. Acurácia quase igual (61,3% e 60,5%)</p>
         </div>
         <div class="col card">
           <div class="label">Quem serve o modelo</div>
-          <p style="font-size: 34px">mesmo modelo, mesmas instâncias, dois provedores</p>
+          <p style="font-size: 36px">mesmo modelo, mesmas instâncias, dois provedores</p>
           <p class="mono" style="font-size: 64px; font-weight: 600; margin: 24px 0 8px">p &lt; 0,001</p>
-          <p style="font-size: 34px">o modelo diverge de si mesmo (850 itens pareados). Registrar modelo, provedor e modo de saída</p>
+          <p style="font-size: 36px">o modelo diverge de si mesmo (850 itens pareados). Registrar modelo, provedor e modo de saída</p>
         </div>
       </div>
       <div class="src">Fonte: Cap. 5, RQ4 e custo zero</div>
@@ -551,7 +551,7 @@
           <tr><td>híbrida</td><td>0,476</td><td>0,379</td><td>0,0078</td></tr>
           <tr class="rule"><td>aleatória</td><td>0,444</td><td>0,339</td><td></td></tr>
         </table>
-        <p class="muted" style="font-size: 30px; margin-top: 18px">8 sementes; 0,0078 é o menor p possível com oito pares. Com 621 classes, as de margem superam a entropia.</p>
+        <p class="muted" style="font-size: 36px; margin-top: 18px">8 sementes; 0,0078 é o menor p possível com oito pares. Com 621 classes, as de margem superam a entropia.</p>
       </div>
       <div class="src">Fonte: Tab. 5.5, Cap. 5</div>
     </section>
@@ -566,10 +566,10 @@
           <tr class="hl"><td>0,2</td><td><b>0,294</b> <span class="muted">(74%)</span></td><td>0,252 <span class="muted">(74%)</span></td><td>0,0078</td></tr>
           <tr><td>0,4</td><td><b>0,215</b> <span class="muted">(54%)</span></td><td>0,186 <span class="muted">(55%)</span></td><td>0,0078</td></tr>
         </table>
-        <p class="muted" style="font-size: 30px; margin-top: 18px">Macro F1 e retenção em relação ao sem ruído. Ruído uniforme, o caso pessimista.</p>
+        <p class="muted" style="font-size: 36px; margin-top: 18px">Macro F1 e retenção em relação ao sem ruído. Ruído uniforme, o caso pessimista.</p>
         <div class="card blue" style="margin-top: 26px">Os oráculos reais erram entre ε ≈ 0,17 e 0,23, e de forma estruturada</div>
       </div>
-      <div class="src">Fonte: Tab. 5.6, Cap. 5</div>
+      <div class="src">Fonte: Tab. 5.6, Cap. 5; Frénay e Verleysen (2014)</div>
     </section>
 
     <section id="s19" class="slide" data-composition-id="s19" data-start="180" data-duration="10" data-label="Escala populacional" data-width="1920" data-height="1080" data-track-index="0" data-no-timeline>
@@ -579,20 +579,20 @@
         <div class="col card green">
           <div class="label">Saturação</div>
           <p class="mono" style="font-size: 50px; font-weight: 600">9.100 ± 600</p>
-          <p style="font-size: 32px">rótulos com entropia no SGD (8 sementes), contra 15.500 ± 1.100 da aleatória</p>
+          <p style="font-size: 36px">rótulos com entropia no SGD (8 sementes), contra 15.500 ± 1.100 da aleatória</p>
         </div>
         <div class="col card">
           <div class="label">Rotular tudo piora</div>
           <p class="mono" style="font-size: 50px; font-weight: 600">0,59 → 0,44</p>
-          <p style="font-size: 32px">Macro F1 do SGD com 15 mil por entropia e com o <i>pool</i> inteiro. A amostra ativa é mais balanceada</p>
+          <p style="font-size: 36px">Macro F1 do SGD com 15 mil por entropia e com o <i>pool</i> inteiro. A amostra ativa é mais balanceada</p>
         </div>
         <div class="col card warn">
           <div class="label" style="color: var(--fail)">Autoavaliação</div>
           <p class="mono" style="font-size: 50px; font-weight: 600">−14 / +34 p.p.</p>
-          <p style="font-size: 32px">subestima a acurácia em até 14 p.p. e superestima o Macro F1 em até 34. Por isso o conjunto reservado</p>
+          <p style="font-size: 36px">subestima a acurácia em até 14 p.p. e superestima o Macro F1 em até 34. Por isso o conjunto reservado</p>
         </div>
       </div>
-      <div class="src">Fonte: Tab. 5.7 e escala populacional, Cap. 5</div>
+      <div class="src">Fonte: Tab. 5.7, Cap. 5; Kossen et al. (2021)</div>
     </section>
 
     <!-- ===================== PILAR 4 ===================== -->
@@ -602,7 +602,7 @@
       <h2 class="claim">Um juiz forte, fora do laço, separa as causas</h2>
       <div class="body row" style="top: 300px">
         <div style="flex: 1.4">
-          <table class="t" style="font-family: var(--sans); font-size: 34px">
+          <table class="t" style="font-family: var(--sans); font-size: 36px">
             <tr><th>Braço</th><th style="text-align: left">Treino</th><th>Isola</th></tr>
             <tr><td class="mono">A</td><td class="l">pipeline real, rótulos do oráculo</td><td class="l">o ciclo</td></tr>
             <tr><td class="mono">B</td><td class="l">mesmos itens, gabarito</td><td class="l">o ruído</td></tr>
@@ -612,7 +612,7 @@
           </table>
         </div>
         <div class="col">
-          <ul class="pts" style="font-size: 34px">
+          <ul class="pts" style="font-size: 36px">
             <li>BERTimbau treinado uma vez por braço</li>
             <li>3 sementes, avaliação nos 177.490</li>
             <li>Lote 16 é achado: no braço D, Macro F1 de 0,368 para 0,459</li>
@@ -691,7 +691,7 @@
     <section id="s25" class="slide" data-composition-id="s25" data-start="240" data-duration="10" data-label="Contribuições" data-width="1920" data-height="1080" data-track-index="0" data-no-timeline>
       <nav class="rail"><span>Abertura</span><span>Método</span><span>Pilares 1 e 2</span><span>Pilar 3</span><span>Seleção e escala</span><span>Pilar 4</span><span class="on">Fechamento</span><span class="num">25 / 27</span></nav>
       <h2 class="claim">Seis contribuições, todas abertas</h2>
-      <div class="body" style="display: grid; grid-template-columns: 1fr 1fr; gap: 22px 36px; font-size: 34px">
+      <div class="body" style="display: grid; grid-template-columns: 1fr 1fr; gap: 22px 36px; font-size: 36px">
         <div class="card"><b>FALCO</b>, com oráculo LLM progressivo e partida a frio informada</div>
         <div class="card"><b>DRI-SL</b>, e o seu limite no regime contínuo (<span style="white-space: nowrap">DRI-SL-C</span>)</div>
         <div class="card">Avaliação instrumentada de <b>oráculos LLM com 621 classes</b>, com custo real</div>
@@ -708,7 +708,7 @@
       <div class="body row">
         <div class="col">
           <div class="label">Limitações</div>
-          <ul class="pts" style="font-size: 34px">
+          <ul class="pts" style="font-size: 36px">
             <li>Base única, criada pelo autor</li>
             <li>BERTimbau econômico (3 épocas, 32 <i>tokens</i>): isso torna o critério <b>mais</b> exigente</li>
             <li>Custos de API datados; as razões entre modelos são mais estáveis</li>
@@ -734,7 +734,7 @@
         </div>
         <div class="card" style="background: #11201a; color: #fff; border-color: #11201a">Critério atingível com 20 mil rótulos; o ciclo executado parou em 11.936 pela regra de parada. <b>Obrigado.</b></div>
       </div>
-      <div class="src">Fonte: Cap. 6, Conclusão</div>
+      <div class="src">Fonte: Cap. 6. Em linha com Hacohen et al. (2022) e Gilardi et al. (2023)</div>
     </section>
 
     <!-- ===================== RESERVA ===================== -->
@@ -743,12 +743,12 @@
       <nav class="rail"><span class="on">Reserva R1</span></nav>
       <h2 class="claim">O lote 128 sub-treinava todos os braços, e o E3 foi refeito com lote 16</h2>
       <div class="body" style="top: 300px">
-        <table class="t" style="font-size: 34px">
+        <table class="t" style="font-size: 36px">
           <tr><th>Lote de treino</th><th>Macro F1 do braço D</th><th style="text-align: left">Situação</th></tr>
           <tr><td>128, configuração inicial</td><td>0,3684</td><td class="l">sub-treinava todos os braços</td></tr>
           <tr class="hl"><td>16, regime homogêneo</td><td>0,459</td><td class="l"><b>é o que a tese imprime (Tabs. 5.8 e 5.9)</b></td></tr>
         </table>
-        <p style="margin-top: 48px; font-size: 32px; width: 1500px">Um teste de controle na mesma semente isolou o efeito do lote, e a varredura inteira foi reexecutada. O braço E tem duas sementes (7 e 42): a 123 não rodou nesse regime.</p>
+        <p style="margin-top: 48px; font-size: 36px; width: 1500px">Um teste de controle na mesma semente isolou o efeito do lote, e a varredura inteira foi reexecutada. O braço E tem duas sementes (7 e 42): a 123 não rodou nesse regime.</p>
       </div>
       <div class="src">Fonte: Cap. 5, Tab. 5.8 e texto que a precede</div>
     </section>
@@ -757,7 +757,7 @@
       <nav class="rail"><span class="on">Reserva R2</span></nav>
       <h2 class="claim">O tamanho de cada experimento foi escolhido para caber no hardware disponível</h2>
       <div class="body" style="top: 300px">
-        <table class="t" style="font-family: var(--sans); font-size: 32px">
+        <table class="t" style="font-family: var(--sans); font-size: 36px">
           <tr><th>Experimento</th><th style="text-align: left">Onde e por quê</th></tr>
           <tr><td>Pilares 1 e 2</td><td class="l">classificador leve (PVBin); estudo do repositório anterior, reexecutado na biblioteca</td></tr>
           <tr><td>E1 e E4</td><td class="l">CPU: pool de 20 mil para as 104 células caberem</td></tr>
@@ -772,7 +772,7 @@
       <nav class="rail"><span class="on">Reserva R3</span></nav>
       <h2 class="claim">A situação escolhe o teste</h2>
       <div class="body" style="top: 300px">
-        <table class="t" style="font-family: var(--sans); font-size: 34px">
+        <table class="t" style="font-family: var(--sans); font-size: 36px">
           <tr><th>Situação</th><th style="text-align: left">Instrumento</th></tr>
           <tr><td>acurácia de um oráculo numa amostra</td><td class="l">IC de Wilson</td></tr>
           <tr><td>dois modelos nas mesmas instâncias</td><td class="l">McNemar exato</td></tr>
@@ -789,11 +789,11 @@
       <div class="body row" style="gap: 36px">
         <div class="col card green">
           <div class="label">1. Densidade semântica</div>
-          <p style="font-size: 34px">Projeta o <i>pool</i> com SBERT, agrupa por k-médias em max(2, ⌊√I⌋) grupos e dá a cada grupo uma cota proporcional, mínima de 1</p>
+          <p style="font-size: 36px">Projeta o <i>pool</i> com SBERT, agrupa por k-médias em max(2, ⌊√I⌋) grupos e dá a cada grupo uma cota proporcional, mínima de 1</p>
         </div>
         <div class="col card blue">
           <div class="label" style="color: var(--blue)">2. Variedade lexical</div>
-          <p style="font-size: 34px">Dentro do grupo, escolhe o texto que mais acrescenta termos ainda não cobertos, pesados pelo TF-IDF do grupo</p>
+          <p style="font-size: 36px">Dentro do grupo, escolhe o texto que mais acrescenta termos ainda não cobertos, pesados pelo TF-IDF do grupo</p>
         </div>
       </div>
       <div class="src">Fonte: Apêndice C</div>
@@ -808,7 +808,7 @@
           <tr><td>S-rand</td><td>60,4%</td><td class="pass">64,2% (p 0,045)</td><td class="pass">65,0% (p 0,012)</td></tr>
           <tr><td>S-strat</td><td>51,8%</td><td class="fail">44,8% (p &lt; 0,001)</td><td class="fail">41,0% (p &lt; 0,001)</td></tr>
         </table>
-        <p class="muted" style="font-size: 30px; margin-top: 18px">gpt-4o-mini, 500 itens pareados por amostra, McNemar exato contra o v3. O <i>prompt</i> é variável do instrumento.</p>
+        <p class="muted" style="font-size: 36px; margin-top: 18px">gpt-4o-mini, 500 itens pareados por amostra, McNemar exato contra o v3. O <i>prompt</i> é variável do instrumento.</p>
       </div>
       <div class="src">Fonte: Tab. 5.4, Cap. 5</div>
     </section>
@@ -816,7 +816,7 @@
     <section id="r6" class="slide" data-composition-id="r6" data-start="320" data-duration="10" data-label="R6 Parada e liberação" data-width="1920" data-height="1080" data-track-index="0" data-no-timeline>
       <nav class="rail"><span class="on">Reserva R6</span></nav>
       <h2 class="claim">Parar, liberar e retreinar seguem regras numéricas</h2>
-      <div class="body row" style="gap: 28px; font-size: 32px">
+      <div class="body row" style="gap: 28px; font-size: 36px">
         <div class="col card"><div class="label">Parada</div>o primeiro de: Macro F1 de validação sem ganho &gt; 10⁻³ por 5 iterações; orçamento; fim do <i>pool</i></div>
         <div class="col card green"><div class="label">Liberação</div>estagnou, atingiu o alvo e o IC de Wilson está acima do piso. Só então, uma medida no teste intocado</div>
         <div class="col card blue"><div class="label" style="color: var(--blue)">Deriva</div>vocabulário novo ou PSI &gt; 0,2; queda de confiança; amostra semanal de 200 itens com o oráculo Inicial</div>
@@ -838,7 +838,7 @@
           </div>
         </div>
         <div class="col">
-          <ul class="pts" style="font-size: 34px">
+          <ul class="pts" style="font-size: 36px">
             <li>Área sob a curva, por Simpson, sobre a área da curva ideal</li>
             <li>Normaliza pelo teto do próprio classificador, e a ALC pelo máximo da métrica</li>
             <li>Só compara execuções com o mesmo orçamento e o mesmo L0</li>

@@ -22,12 +22,12 @@ const THEME = {
   colors: {
     dk1: "222B27", lt1: "FFFFFF", dk2: "004F38", lt2: "F2F5F3",
     accent1: "004F38", accent2: "2456A6", accent3: "B4432F",
-    accent4: "7A8A83", accent5: "A9C4B8", accent6: "C7D3E8",
+    accent4: "5F6E68", accent5: "A9C4B8", accent6: "C7D3E8",
     hlink: "2456A6", folHlink: "5B4A8A",
   },
 };
 // hex para opcoes que so aceitam hex (graficos, grades)
-const H = { green: "004F38", blue: "2456A6", red: "B4432F", gray: "7A8A83", light: "D9E2DD", ink: "222B27", paleBlue: "9DB4DA", paleGreen: "A9C4B8" };
+const H = { green: "004F38", blue: "2456A6", red: "B4432F", gray: "5F6E68", light: "D9E2DD", ink: "222B27", paleBlue: "9DB4DA", paleGreen: "A9C4B8" };
 
 const pres = new pptxgen();
 pres.layout = "LAYOUT_16x9"; // 10 x 5.625 in
@@ -38,7 +38,7 @@ const C = pres.SchemeColor;
 
 const M = 0.5;            // margem
 const W = 10 - 2 * M;     // largura util
-const F = { title: 26, sect: 20, body: 20, label: 16, cite: 12, crumb: 10 };
+const F = { title: 26, sect: 20, body: 20, label: 16, cite: 12, crumb: 11 };
 const SECOES = ["Abertura", "Método", "Pilares 1 e 2", "Pilar 3", "Seleção e escala", "Pilar 4", "Fechamento"];
 
 // ---------- layouts ----------
@@ -89,7 +89,7 @@ function fonte(slide, texto) {
   slide.addText(texto, T({ x: M, y: 5.15, w: 8.4, h: 0.32, fontSize: F.cite, color: C.accent4, margin: 0, valign: "middle", objectName: "fonte" }));
 }
 function corte(slide) {
-  slide.addText("pode cortar", T({ x: 7.6, y: 5.18, w: 1.4, h: 0.3, fontSize: 9, italic: true, color: C.accent4, align: "right", margin: 0, objectName: "marca-corte" }));
+  slide.addText("pode cortar", T({ x: 7.6, y: 5.18, w: 1.4, h: 0.3, fontSize: 11, italic: true, color: C.accent4, align: "right", margin: 0, objectName: "marca-corte" }));
 }
 function conteudo(secao, titulo, notas, opts = {}) {
   const s = novoSlide({ masterName: "CONTEUDO", sectionTitle: secao });
@@ -147,8 +147,8 @@ const ax = (o) => Object.assign({}, eixo, o);
 {
   const s = novoSlide({ masterName: "CAPA", sectionTitle: "Abertura" });
   s.addText("Defesa de doutorado · PPGMNE/UFPR", T({ x: 0.7, y: 0.6, w: 6, h: 0.35, fontSize: 14, bold: true, color: "A9C4B8", margin: 0 }));
-  s.addText("Aprendizado Ativo com Modelos de Linguagem para Textos Curtos em Português", T({ x: 0.7, y: 1.05, w: 5.6, h: 1.65, fontSize: 30, bold: true, color: "FFFFFF", valign: "top", margin: 0 }));
-  s.addText([{ text: "FALCO: ", options: { bold: true } }, { text: "Framework", options: { italic: true } }, { text: " de Aprendizado Ativo com LLM para texto CurtO. Descrições de nota fiscal em 621 categorias." }], T({ x: 0.7, y: 2.8, w: 5.6, h: 0.75, fontSize: 15, color: "D7E5DE", valign: "top", margin: 0 }));
+  s.addText("Aprendizado Ativo com Modelos de Linguagem para Textos Curtos em Português", T({ x: 0.7, y: 1.0, w: 5.7, h: 1.85, fontSize: 33, bold: true, color: "FFFFFF", valign: "top", margin: 0 }));
+  s.addText([{ text: "FALCO: ", options: { bold: true } }, { text: "Framework", options: { italic: true } }, { text: " de Aprendizado Ativo com LLM para texto CurtO. Descrições de nota fiscal em 621 categorias." }], T({ x: 0.7, y: 2.95, w: 5.7, h: 0.7, fontSize: 15, color: "D7E5DE", valign: "top", margin: 0 }));
   s.addText([
     { text: "Gilsiley Henrique Darú", options: { bold: true, fontSize: 16, breakLine: true } },
     { text: "Orientador: Prof. Dr. Gustavo Valentim Loch", options: { fontSize: 13, breakLine: true } },
@@ -166,14 +166,14 @@ const ax = (o) => Object.assign({}, eixo, o);
   numero(s, { x: 6.1, y: 2.55, w: 3.4, h: 1.0 }, "4 a 50", "caracteres por descrição, mediana 32");
   numero(s, { x: 6.1, y: 3.65, w: 3.4, h: 1.1 }, "5,7%", "na maior classe (biscoito); centenas têm poucas dezenas");
   lista(s, ["Pouco contexto e muita abreviação", "Cauda longa de classes raras"], { x: M, y: 3.2, w: 5.2, h: 1.4 });
-  fonte(s, "Fonte: Cap. 2 (texto curto) e Cap. 3 (dados); exemplos da Tab. 5.3");
+  fonte(s, "Fonte: Song et al. (2014); Alsmadi e Gan (2019); Cap. 3 (dados); exemplos da Tab. 5.3");
 }
 {
   const s = conteudo("Abertura", "Rotular é o custo dominante, e o aprendizado ativo falha justamente na partida a frio",
     "[1:30 | 3:30] O gargalo não é o modelo, é o rótulo. Explique a partida a frio devagar: sem rótulo, o modelo não sabe o que é informativo. Transição: LLMs mexem justamente nessa fase.", { corte: true });
   cartao(s, { x: M, y: 1.55, w: 4.3, h: 2.9 }, "Aprendizado ativo", "Rotula só o que mais informa ao modelo e reduz quantos rótulos são precisos", C.accent1, "FFFFFF", 20);
   cartao(s, { x: 5.2, y: 1.55, w: 4.3, h: 2.9 }, "Onde ele é frágil", "Partida a frio: com poucos rótulos, o modelo ainda não sabe o que é informativo. Retreinar a cada iteração é caro.", C.accent3, "FBEFEC", 20);
-  fonte(s, "Fonte: Cap. 1, Problema de pesquisa; Settles (2009)");
+  fonte(s, "Fonte: Cap. 1, Problema de pesquisa; Settles (2009); Zhang et al. (2022)");
 }
 {
   const s = conteudo("Abertura", "Trabalhos recentes usam LLM em partes do ciclo, mas falta a formulação integrada para português",
@@ -329,7 +329,7 @@ const ax = (o) => Object.assign({}, eixo, o);
   s.addShape(pres.shapes.RECTANGLE, { x: 3.32, y: 1.65, w: 0.66, h: 2.75, fill: { color: H.blue, transparency: 85 }, line: { color: H.blue, width: 0.5, transparency: 50 }, objectName: "faixa-oraculos" });
   nota(s, { x: 3.0, y: 1.5, w: 1.4, h: 0.34 }, "oráculos reais", H.blue);
   lista(s, [["p = 0,0078 ", "em todo ε"], ["Retenção igual: ", "87%, 74% e 54%"], ["Ruído uniforme: ", "o caso pessimista"]], { x: 6.45, y: 1.55, w: 3.05, h: 3.4 }, 18);
-  fonte(s, "Fonte: Tabs. 5.5 (ε = 0) e 5.6, Cap. 5; 8 sementes");
+  fonte(s, "Fonte: Tabs. 5.5 (ε = 0) e 5.6, Cap. 5; 8 sementes; Frénay e Verleysen (2014)");
 }
 {
   const s = conteudo("Seleção e escala", "Em escala, menos rótulos podem render mais, e a autoavaliação engana",
@@ -420,25 +420,35 @@ const ax = (o) => Object.assign({}, eixo, o);
     { text: "20 mil rótulos (8,6% da população) bastam em acurácia, nas três sementes.", options: { breakLine: true } },
     { text: "3. A execução parou cedo por causa conhecida: ", options: { bold: true, breakLine: false } },
     { text: "a parada do classificador leve, não o oráculo nem a seleção.", options: {} },
-  ], T({ x: M, y: 0.95, w: W, h: 3.5, fontSize: 21, color: "FFFFFF", paraSpaceAfter: 16, valign: "top", margin: 0 }));
-  s.addText("Gilsiley Henrique Darú · PPGMNE/UFPR · Obrigado. Perguntas e comentários são bem-vindos.", T({ x: M, y: 4.75, w: 8.3, h: 0.4, fontSize: 14, color: "A9C4B8", margin: 0 }));
+  ], T({ x: M, y: 0.95, w: W, h: 3.3, fontSize: 21, color: "FFFFFF", paraSpaceAfter: 16, valign: "top", margin: 0 }));
+  s.addText("Em linha com Hacohen et al. (2022), sobre representatividade com pouco orçamento, e Gilardi et al. (2023), sobre o custo da anotação por LLM.", T({ x: M, y: 4.3, w: 8.3, h: 0.4, fontSize: 13, italic: true, color: "A9C4B8", margin: 0 }));
+  s.addText("Gilsiley Henrique Darú · PPGMNE/UFPR · Obrigado. Perguntas e comentários são bem-vindos.", T({ x: M, y: 4.8, w: 8.3, h: 0.4, fontSize: 14, color: "A9C4B8", margin: 0 }));
   s.addNotes("[1:30 | 47:00] Este slide fica na tela durante as perguntas. Recapitule as três frases e convide: 'Fico à disposição para perguntas e comentários.'");
 }
 {
-  const s = novoSlide({ masterName: "APENDICE", sectionTitle: "Referências" });
-  s.addText("Referências", { placeholder: "title" });
   const refs = [
+    "Alsmadi, I.; Gan, K. H. (2019). Review of short-text classification. International Journal of Web Information Systems, 15(2):155-182.",
     "Bayer, M.; Lutz, J.; Reuter, C. (2026). ActiveLLM: Large language model-based active learning for textual few-shot scenarios. Transactions of the ACL, 14:1-22.",
     "Darú, G. H. (2024). Categorização de produtos em e-commerce: avaliação do método argmax para classificação de descrições curtas em português. Dissertação de Mestrado, ICMC/USP.",
     "Darú, G. H. (2026). activelearning: biblioteca de aprendizado ativo com oráculo de modelo de linguagem. Software versionado.",
+    "Frénay, B.; Verleysen, M. (2014). Classification in the presence of label noise: A survey. IEEE Transactions on Neural Networks and Learning Systems, 25(5):845-869.",
+    "Gilardi, F.; Alizadeh, M.; Kubli, M. (2023). ChatGPT outperforms crowd workers for text-annotation tasks. PNAS, 120(30):e2305016120.",
     "Guyon, I.; Cawley, G.; Dror, G.; Lemaire, V. (2011). Results of the active learning challenge. Active Learning and Experimental Design Workshop (AISTATS 2010), v. 16, p. 19-45.",
+    "Hacohen, G.; Dekel, A.; Weinshall, D. (2022). Active learning on a budget: Opposite strategies suit high and low budgets. ICML, PMLR 162.",
     "Kossen, J.; Farquhar, S.; Gal, Y.; Rainforth, T. (2021). Active testing: Sample-efficient model evaluation. ICML, PMLR 139.",
     "Reimers, N.; Gurevych, I. (2019). Sentence-BERT: sentence embeddings using Siamese BERT-networks. EMNLP-IJCNLP.",
     "Settles, B. (2009). Active learning literature survey. Computer Sciences Technical Report 1648, University of Wisconsin-Madison.",
+    "Song, G.; Ye, Y.; Du, X.; Huang, X.; Bie, S. (2014). Short text classification: A survey. Journal of Multimedia, 9(5):635-643.",
     "Souza, F.; Nogueira, R.; Lotufo, R. (2020). BERTimbau: pretrained BERT models for Brazilian Portuguese. BRACIS.",
     "Zhang, Y.; Takada, S. (2025). Applying LLMs to active learning: Toward cost-efficient cross-task text classification without manually labeled data. International Journal of Intelligent Systems.",
+    "Zhang, Z.; Strubell, E.; Hovy, E. (2022). A survey of active learning for natural language processing. EMNLP 2022.",
   ];
-  s.addText(refs.map((r, i) => ({ text: r, options: { breakLine: i < refs.length - 1 } })), T({ x: M, y: 1.25, w: W, h: 3.9, fontSize: 12, color: C.text1, paraSpaceAfter: 5, valign: "top", margin: 0 }));
+  const metade = Math.ceil(refs.length / 2);
+  [refs.slice(0, metade), refs.slice(metade)].forEach((parte, k) => {
+    const s = novoSlide({ masterName: "APENDICE", sectionTitle: "Referências" });
+    s.addText(`Referências (${k + 1} de 2)`, { placeholder: "title" });
+    s.addText(parte.map((r, i) => ({ text: r, options: { breakLine: i < parte.length - 1 } })), T({ x: M, y: 1.2, w: W, h: 3.85, fontSize: 12, color: C.text1, paraSpaceAfter: 6, valign: "top", margin: 0 }));
+  });
 }
 
 // ================= APÊNDICE =================

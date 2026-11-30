@@ -16,7 +16,7 @@ para comparar. A referência é a tese entregue à banca (`tese daru.pdf`, idên
 | Corpo de texto com no mínimo 20 pt, até ~40 palavras | texto cortado em relação à v3 |
 | Trilha de seções em deck com mais de 15 slides | trilha discreta no topo |
 | Conclusões como último slide principal, com contato | slide 26, fica na tela durante as perguntas |
-| Slide de referências | slide 27, só com obras citadas nos slides |
+| Slide de referências | slides 27 e 28, só com obras citadas nos slides, como na bibliografia da tese |
 | Apêndice rotulado para as perguntas | Reservas R1 a R7, as mesmas da v3. Não se chamam "Apêndice A a G" para não confundir com os apêndices da tese |
 | Marcar o que cortar se faltar tempo | slides 3, 13, 16 e 17 têm "pode cortar" no rodapé |
 
@@ -43,3 +43,18 @@ $env:NODE_PATH = "$HOME\.cache\pptx-tools\node_modules"; node apresentacao\v4-pp
 Sem a variável `PPTX_SKILL_DIR` o gerador não aplica as cores do tema ao arquivo (o
 PowerPoint mostraria a paleta padrão do Office nos elementos que usam cor do tema). Com a
 skill de PPTX instalada, aponte `PPTX_SKILL_DIR` para a pasta dela antes de rodar.
+
+## O que a skill scientific-slides acrescentou
+
+A skill [scientific-slides](https://github.com/K-Dense-AI/scientific-agent-skills) foi usada
+só pelas regras e pelo validador; a geração de slides por imagem (API externa) não foi usada.
+
+- Contraste: o cinza de fontes, trilha e "pode cortar" passou de 3,6:1 para 5,4:1 (`5F6E68`).
+- Tamanhos: trilha de 10 para 11 pt, "pode cortar" de 9 para 11 pt, título da capa 33 pt.
+  O slide tem 10 pol. de largura; no padrão de 13,3 pol. isso equivale a 14,7 e 44 pt.
+- Citações da bibliografia da tese na abertura (Song; Alsmadi e Gan; Settles; Zhang et al.)
+  e no fechamento (Frénay e Verleysen; Hacohen; Gilardi).
+
+O validador da skill (`validate_presentation.py`) aprova o deck e ainda avisa "texto abaixo
+de 18 pt" e "mais de 6 itens" nas referências. O primeiro aviso conta pontos absolutos sem
+considerar a largura menor do slide; o segundo conta cada referência como item.

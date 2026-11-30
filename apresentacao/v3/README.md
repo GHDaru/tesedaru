@@ -72,3 +72,14 @@ arquivo.
 ```
 
 Depois junte os PNGs em ordem num PDF (qualquer ferramenta serve; aqui foi o Pillow).
+
+## O que a skill scientific-slides acrescentou
+
+A skill [scientific-slides](https://github.com/K-Dense-AI/scientific-agent-skills) foi usada
+só pelas regras e pelo validador; a geração de slides por imagem (API externa) não foi usada.
+
+- Corpo de texto com no mínimo 18 pt (36 px num slide de 1920 px); o título da capa com 44 pt.
+- Contraste da trilha do topo de 2,7:1 para 4,7:1 (`--faint: #63716b`).
+- Plano B: as notas dos slides 3, 10, 14, 17 e 18 começam com "PODE CORTAR se faltar tempo".
+- Citações da bibliografia da tese na abertura (Song; Alsmadi e Gan; Settles; Zhang et al.)
+  e no fechamento (Frénay e Verleysen; Kossen; Hacohen; Gilardi).
