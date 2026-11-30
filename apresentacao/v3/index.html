@@ -94,9 +94,9 @@
       svg text { font-family: var(--sans); }
       /* capa */
       #s01 .kicker { position: absolute; left: 120px; top: 120px; font: 700 28px/1 var(--mono); letter-spacing: 0.1em; text-transform: uppercase; color: var(--green); }
-      #s01 h1 { position: absolute; left: 120px; top: 190px; font: 700 170px/1 var(--serif); color: var(--green); letter-spacing: -0.01em; }
-      #s01 .t2 { position: absolute; left: 120px; top: 390px; width: 1000px; font: 600 58px/1.15 var(--serif); }
-      #s01 .t3 { position: absolute; left: 120px; top: 560px; width: 1000px; font: 400 38px/1.3 var(--sans); color: var(--muted); }
+      #s01 h1 { position: absolute; left: 120px; top: 180px; width: 1000px; font: 700 76px/1.1 var(--serif); color: var(--green); text-wrap: balance; }
+      #s01 .t2 { position: absolute; left: 120px; top: 480px; width: 1000px; font: 600 40px/1.25 var(--serif); }
+      #s01 .t3 { position: absolute; left: 120px; top: 600px; width: 1000px; font: 400 32px/1.3 var(--sans); color: var(--muted); }
       #s01 .who { position: absolute; left: 120px; top: 760px; width: 1080px; font: 400 32px/1.45 var(--sans); }
       #s01 .who b { font-size: 40px; }
       #s01 img { position: absolute; right: 120px; top: 150px; height: 780px; width: auto; border: 2px solid var(--rule); box-shadow: 0 12px 40px rgba(17, 32, 26, 0.12); }
@@ -126,7 +126,7 @@
     <script type="application/hyperframes-slideshow+json">
       {
         "slides": [
-          { "sceneId": "s01", "notes": "[0:30 | acumulado 0:30] Cumprimente a banca: 'Bom dia. Vou apresentar o FALCO, um framework de aprendizado ativo com oráculos LLM para classificação de texto curto em português.' Respire. Não leia o slide." },
+          { "sceneId": "s01", "notes": "[0:30 | acumulado 0:30] Cumprimente a banca: 'Bom dia. Vou apresentar a tese Aprendizado Ativo com Modelos de Linguagem para Textos Curtos em Português. A proposta é o FALCO, um framework que reduz o custo de rotular.' Respire. Não leia o slide." },
           { "sceneId": "s02", "notes": "[1:30 | 2:00] Leia CERV BRAHMA LT 350ML em voz alta. Pouco contexto, abreviação, caixa alta, e 621 classes com cauda longa. Feche com: por isso o Macro F1 é implacável e a partida a frio é crítica. As duas ideias voltam depois." },
           { "sceneId": "s03", "notes": "[1:30 | 3:30] A frase que a banca precisa reter: o gargalo não é o modelo, é o rótulo. Explique a partida a frio devagar: sem rótulo, o modelo não sabe o que é informativo. Transição: LLMs mexem justamente nessa fase." },
           { "sceneId": "s04", "notes": "[1:30 | 5:00] Não faça revisão de literatura falada. ActiveLLM e Zhang tratam partes. O que falta é a formulação para português e texto curto, com cada componente validado. Esta tese se posiciona nesse espaço." },
@@ -144,9 +144,9 @@
           { "sceneId": "s16", "notes": "[1:30 | 28:00] Nenhum oráculo passa de 85%, então o cenário central é aprendizado com rótulo ruidoso. A configuração derivada é v4-flash como Inicial e v4-pro como Avançado. Diga com clareza: o ciclo executado usou o nemotron gratuito. A banca vai perguntar, e a resposta já está na tela." },
           { "sceneId": "s17", "hotspots": [{ "id": "h-r7", "label": "O que é a LCE", "target": "r7", "region": { "x": 56.25, "y": 90.74, "w": 24.48, "h": 5.56 } }], "notes": "[1:30 | 29:30] Com oráculo perfeito, toda estratégia de incerteza vence a aleatória em 8 de 8 sementes; p = 0,0078 é o mínimo possível com oito pares. Com 621 classes, as de margem superam a entropia." },
           { "sceneId": "s18", "notes": "[1:30 | 31:00] A vantagem da entropia sobrevive até 40% de ruído. A retenção é igual nas duas estratégias. O desenho é pessimista: ruído uniforme, enquanto o ruído real é estruturado. Os oráculos reais ficam entre 0,17 e 0,23." },
-          { "sceneId": "s19", "notes": "[2:30 | 33:30] Três achados em escala. Entropia satura com cerca de metade dos rótulos da aleatória, 8 de 8 sementes. Rotular tudo pode piorar o Macro F1, porque a amostra ativa é mais balanceada que a natural. E a autoavaliação engana nos dois sentidos: por isso o FALCO exige conjunto reservado. Se perguntarem do DRI-SL-C: sobe o teto do SGD de 0,441 para 0,491, semente única, descritivo." },
+          { "sceneId": "s19", "notes": "[2:30 | 33:30] Três achados em escala. Entropia satura com cerca de metade dos rótulos da aleatória, e o teto dela fica acima do aleatório em 8 de 8 sementes no SGD. Rotular tudo pode piorar o Macro F1, porque a amostra ativa é mais balanceada que a natural. E a autoavaliação engana nos dois sentidos: por isso o FALCO exige conjunto reservado. Se perguntarem do DRI-SL-C: sobe o teto do SGD de 0,441 para 0,491, semente única, descritivo." },
           { "sceneId": "s20", "hotspots": [{ "id": "h-r2", "label": "Onde rodou", "target": "r2", "region": { "x": 56.25, "y": 90.74, "w": 24.48, "h": 5.56 } }], "notes": "[2:00 | 35:30] O juiz fica fora do laço: BERTimbau treinado uma vez por braço. Cada braço isola uma causa. O lote 16 foi um achado: com lote 128 tudo estava sub-treinado." },
-          { "sceneId": "s21", "fragments": [200.5, 201.5], "hotspots": [{ "id": "h-r1", "label": "Por que os números mudaram", "target": "r1", "region": { "x": 56.25, "y": 90.74, "w": 24.48, "h": 5.56 } }], "notes": "[1:30 | 37:00] Leia a tabela. Clique e diga com calma: na configuração executada, a hipótese não se confirma. 0,705 contra 0,843. Não se desculpe: o valor está na decomposição, que vem agora." },
+          { "sceneId": "s21", "fragments": [200.5, 201.5], "hotspots": [{ "id": "h-r1", "label": "Por que lote 16", "target": "r1", "region": { "x": 56.25, "y": 90.74, "w": 24.48, "h": 5.56 } }], "notes": "[1:30 | 37:00] Leia a tabela. Clique e diga com calma: na configuração executada, a hipótese não se confirma. 0,705 contra 0,843. Não se desculpe: o valor está na decomposição, que vem agora." },
           { "sceneId": "s22", "fragments": [210.5, 211.5, 212.5, 213.5], "notes": "[2:30 | 39:30] Três cliques, três causas descartadas ou confirmadas. Ruído: custa acurácia e empata em Macro F1. Seleção: compra Macro F1 e cobertura. Orçamento: o culpado, e como B e E usam gabarito, nenhum oráculo sustentaria o critério sob essa parada." },
           { "sceneId": "s23", "fragments": [220.5, 221.5, 222.5, 223.5, 224.5], "notes": "[3:00 | 42:30] Antecipe a pergunta 'você mudou a trave?'. Não: a varredura é post hoc e com gabarito, e só localiza onde o critério passa a valer. Revele linha a linha. Acurácia cruza em 20 mil, nas três sementes, a menor em 0,850. Macro F1 cruza em 30 mil. E35 fica à frente da régua na média, com uma semente invertendo em Macro F1." },
           { "sceneId": "s24", "fragments": [230.5, 231.5], "notes": "[1:00 | 43:30] O veredito tem duas partes, e as duas são verdadeiras. Diga uma, clique, diga a outra." },
@@ -155,12 +155,12 @@
           { "sceneId": "s27", "notes": "[1:00 | 48:00] Recapitule as três etapas e o veredito em duas partes. Agradeça e abra para perguntas com calma." }
         ],
         "slideSequences": [
-          { "id": "r1", "label": "R1 Três regimes do E3′", "slides": [{ "sceneId": "r1", "notes": "Reserva. Por que os números mudaram desde julho: três regimes de treino, e a tese imprime só o homogêneo." }] },
-          { "id": "r2", "label": "R2 Ambientes", "slides": [{ "sceneId": "r2", "notes": "Reserva. Onde cada experimento rodou. Onde não há registro, a tabela diz isso em vez de inferir." }] },
+          { "id": "r1", "label": "R1 Por que lote 16", "slides": [{ "sceneId": "r1", "notes": "Reserva. O lote 128 sub-treinava todos os braços. Um teste de controle na mesma semente isolou o efeito, e a varredura inteira foi refeita com lote 16. Todos os números do E3 na tese são desse regime. O braço E tem duas sementes porque a 123 não rodou nesse regime." }] },
+          { "id": "r2", "label": "R2 Ambientes", "slides": [{ "sceneId": "r2", "notes": "Reserva. Onde cada experimento rodou, nos termos da tese. O tamanho de cada experimento foi escolhido para caber no hardware: 104 células em CPU no E1 e E4, e o pool de 50 mil para caber numa GPU no E3." }] },
           { "id": "r3", "label": "R3 Instrumentação", "slides": [{ "sceneId": "r3", "notes": "Reserva. Situação define o instrumento. Por que oito sementes: p mínimo de 0,0078 no Wilcoxon pareado." }] },
           { "id": "r4", "label": "R4 DRI-SL", "slides": [{ "sceneId": "r4", "notes": "Reserva. O algoritmo em duas etapas. Determinístico dada a semente. A etapa lexical evita quase-duplicatas, frequentes no domínio: 7,7% das linhas repetem descrição e rótulo." }] },
           { "id": "r5", "label": "R5 Ablação de prompt", "slides": [{ "sceneId": "r5", "notes": "Reserva. Regras de fronteira ajudam na distribuição natural e atrapalham na amostra estratificada: o prompt é variável do instrumento." }] },
-          { "id": "r6", "label": "R6 Parada e liberação", "slides": [{ "sceneId": "r6", "notes": "Reserva. Apêndice A7: três gatilhos de parada, três condições de liberação, três camadas de deriva." }] },
+          { "id": "r6", "label": "R6 Parada e liberação", "slides": [{ "sceneId": "r6", "notes": "Reserva. Apêndice G: três gatilhos de parada, três condições de liberação, três camadas de deriva." }] },
           { "id": "r7", "label": "R7 LCE", "slides": [{ "sceneId": "r7", "notes": "Reserva. Definição da LCE e diferença para a ALC." }] }
         ]
       }
@@ -170,9 +170,9 @@
 
     <section id="s01" class="slide" data-composition-id="s01" data-start="0" data-duration="10" data-label="Título" data-width="1920" data-height="1080" data-track-index="0" data-no-timeline>
       <div class="kicker">Defesa de doutorado · PPGMNE/UFPR</div>
-      <h1>FALCO</h1>
-      <div class="t2">Aprendizado ativo com oráculos LLM para classificação de texto curto</div>
-      <div class="t3">Reduzindo o custo de rotulagem em português com 621 categorias</div>
+      <h1>Aprendizado Ativo com Modelos de Linguagem para Textos Curtos em Português</h1>
+      <div class="t2">FALCO: <i>Framework</i> de Aprendizado Ativo com LLM para texto CurtO</div>
+      <div class="t3">Descrições de nota fiscal em 621 categorias</div>
       <div class="who"><b>Gilsiley Henrique Darú</b><br />Orientador: Prof. Dr. Gustavo Valentim Loch<br />Programa de Pós-Graduação em Métodos Numéricos em Engenharia<br />Universidade Federal do Paraná</div>
       <img src="assets/capa.png" alt="Capa da tese" />
       <div class="band"></div>
@@ -193,7 +193,7 @@
           <div class="col"><div class="label">Classes</div>621 categorias; a maior, <i>biscoito</i>, tem 5,7%, e centenas têm poucas dezenas</div>
         </div>
       </div>
-      <div class="src">Fonte: Cap. 2 (texto curto); Cap. 3 (dados); exemplos da Tab. de erros, Cap. 5</div>
+      <div class="src">Fonte: Cap. 2 (texto curto); Cap. 3 (dados); exemplos da Tab. 5.3</div>
     </section>
 
     <section id="s03" class="slide" data-composition-id="s03" data-start="20" data-duration="10" data-label="O gargalo é o rótulo" data-width="1920" data-height="1080" data-track-index="0" data-no-timeline>
@@ -226,11 +226,11 @@
         </div>
         <ul class="pts" style="margin-top: 50px">
           <li><b>ActiveLLM</b> (Bayer et al., 2026): LLM apoia a seleção quando há poucos exemplos</li>
-          <li><b>Zhang et al.</b> (2025): LLM como rotulador de baixo custo no ciclo</li>
+          <li><b>Zhang e Takada</b> (2025): LLM como rotulador de baixo custo no ciclo</li>
           <li>Falta articular as três peças, <b>com validação empírica em cada componente</b></li>
         </ul>
       </div>
-      <div class="src">Fonte: Cap. 1, Lacuna; tabela de lacunas</div>
+      <div class="src">Fonte: Cap. 1, Lacuna; Tab. 2.3</div>
     </section>
 
     <section id="s05" class="slide" data-composition-id="s05" data-start="40" data-duration="10" data-label="Pergunta e hipótese" data-width="1920" data-height="1080" data-track-index="0" data-no-timeline>
@@ -399,7 +399,7 @@
           </ul>
         </div>
       </div>
-      <div class="src">Fonte: Cap. 4, sensibilidade a L0; Cap. 6, síntese</div>
+      <div class="src">Fonte: Cap. 4, sensibilidade a L0 e Tab. 4.3; Cap. 6, síntese</div>
     </section>
 
     <section id="s12" class="slide" data-composition-id="s12" data-start="110" data-duration="10" data-label="DRI-SL contra o AG" data-width="1920" data-height="1080" data-track-index="0" data-no-timeline>
@@ -415,7 +415,7 @@
         <p class="muted" style="font-size: 30px; margin-top: 14px">Acurácia, classificador PVBin. O AG gastou 2.000 avaliações supervisionadas por cenário.</p>
         <div id="s12-cons" class="frag card blue" style="margin-top: 28px">A comparação é <b>conservadora</b>: com protocolo anticircularidade, o AG estava inflado em até 6,3 p.p.</div>
       </div>
-      <div class="src">Fonte: Tab. DRI-SL vs. AG, Cap. 4</div>
+      <div class="src">Fonte: Tab. 4.2, Cap. 4</div>
     </section>
 
     <!-- ===================== PILAR 3 ===================== -->
@@ -465,7 +465,7 @@
           </ul>
         </div>
       </div>
-      <div class="src">Fonte: Tabs. E0 principal e E0 custo, Cap. 5. Acurácia na amostra S-rand; gpt-4o-mini fora da escala</div>
+      <div class="src">Fonte: Tabs. 5.1 e 5.2, Cap. 5. Acurácia na amostra S-rand; gpt-4o-mini fora da escala</div>
     </section>
 
     <section id="s14" class="slide" data-composition-id="s14" data-start="130" data-duration="10" data-label="O erro é estruturado" data-width="1920" data-height="1080" data-track-index="0" data-no-timeline>
@@ -488,7 +488,7 @@
         </div>
         <div class="card blue" style="margin-top: 34px; font-size: 32px">Macro F1 zero-shot ≈ 0,79 contra 0,70 do supervisionado leve. Ressalvas: suporte por classe diferente e 795 contra 621 classes. A margem é limite superior.</div>
       </div>
-      <div class="src">Fonte: Cap. 5, RQ3 e Tab. de erros; Cap. 6, síntese</div>
+      <div class="src">Fonte: Cap. 5, RQ3 e Tab. 5.3; Cap. 6, síntese</div>
     </section>
 
     <section id="s15" class="slide" data-composition-id="s15" data-start="140" data-duration="10" data-label="A medição é parte do método" data-width="1920" data-height="1080" data-track-index="0" data-no-timeline>
@@ -534,7 +534,7 @@
           <div class="card blue"><div class="label" style="color: var(--blue)">Ciclo executado</div>nemotron, o oráculo gratuito</div>
         </div>
       </div>
-      <div class="src">Fonte: Cap. 5, Gate; Cap. 3</div>
+      <div class="src">Fonte: Tab. 5.1 e decisão do gate, Cap. 5; Cap. 3</div>
     </section>
 
     <!-- ===================== SELEÇÃO E ESCALA ===================== -->
@@ -553,7 +553,7 @@
         </table>
         <p class="muted" style="font-size: 30px; margin-top: 18px">8 sementes; 0,0078 é o menor p possível com oito pares. Com 621 classes, as de margem superam a entropia.</p>
       </div>
-      <div class="src">Fonte: Cap. 5, seleção com oráculo perfeito</div>
+      <div class="src">Fonte: Tab. 5.5, Cap. 5</div>
     </section>
 
     <section id="s18" class="slide" data-composition-id="s18" data-start="170" data-duration="10" data-label="Robustez ao ruído" data-width="1920" data-height="1080" data-track-index="0" data-no-timeline>
@@ -569,7 +569,7 @@
         <p class="muted" style="font-size: 30px; margin-top: 18px">Macro F1 e retenção em relação ao sem ruído. Ruído uniforme, o caso pessimista.</p>
         <div class="card blue" style="margin-top: 26px">Os oráculos reais erram entre ε ≈ 0,17 e 0,23, e de forma estruturada</div>
       </div>
-      <div class="src">Fonte: Cap. 5, robustez ao ruído</div>
+      <div class="src">Fonte: Tab. 5.6, Cap. 5</div>
     </section>
 
     <section id="s19" class="slide" data-composition-id="s19" data-start="180" data-duration="10" data-label="Escala populacional" data-width="1920" data-height="1080" data-track-index="0" data-no-timeline>
@@ -579,7 +579,7 @@
         <div class="col card green">
           <div class="label">Saturação</div>
           <p class="mono" style="font-size: 50px; font-weight: 600">9.100 ± 600</p>
-          <p style="font-size: 32px">rótulos com entropia, contra 15.500 ± 1.100 da aleatória. 8 de 8 sementes (SGD)</p>
+          <p style="font-size: 32px">rótulos com entropia no SGD (8 sementes), contra 15.500 ± 1.100 da aleatória</p>
         </div>
         <div class="col card">
           <div class="label">Rotular tudo piora</div>
@@ -592,12 +592,12 @@
           <p style="font-size: 32px">subestima a acurácia em até 14 p.p. e superestima o Macro F1 em até 34. Por isso o conjunto reservado</p>
         </div>
       </div>
-      <div class="src">Fonte: Tab. E6 e Seção de escala populacional, Cap. 5</div>
+      <div class="src">Fonte: Tab. 5.7 e escala populacional, Cap. 5</div>
     </section>
 
     <!-- ===================== PILAR 4 ===================== -->
 
-    <section id="s20" class="slide" data-composition-id="s20" data-start="190" data-duration="10" data-label="O desenho do E3′" data-width="1920" data-height="1080" data-track-index="0" data-no-timeline>
+    <section id="s20" class="slide" data-composition-id="s20" data-start="190" data-duration="10" data-label="O desenho do E3" data-width="1920" data-height="1080" data-track-index="0" data-no-timeline>
       <nav class="rail"><span>Abertura</span><span>Método</span><span>Pilares 1 e 2</span><span>Pilar 3</span><span>Seleção e escala</span><span class="on">Pilar 4</span><span>Fechamento</span><span class="num">20 / 27</span></nav>
       <h2 class="claim">Um juiz forte, fora do laço, separa as causas</h2>
       <div class="body row" style="top: 300px">
@@ -637,7 +637,7 @@
         </table>
         <div id="s21-verd" class="frag card warn" style="margin-top: 24px; padding: 20px 34px"><b>0,705 &lt; 0,843.</b> O ciclo parou em 11.936 rótulos, 5,2% da população</div>
       </div>
-      <div class="src">Fonte: Tab. E3′, Cap. 5. Média de 3 sementes; E com 2</div>
+      <div class="src">Fonte: Tab. 5.8, Cap. 5. Média de 3 sementes; E com 2</div>
     </section>
 
     <section id="s22" class="slide" data-composition-id="s22" data-start="210" data-duration="10" data-label="Decomposição" data-width="1920" data-height="1080" data-track-index="0" data-no-timeline>
@@ -667,7 +667,7 @@
         </table>
         <p class="muted" style="font-size: 28px; margin-top: 16px">Achado <i>post hoc</i>, com rótulos de gabarito: localiza onde o critério passa a valer e não muda o critério. Teto: 34.724 rótulos.</p>
       </div>
-      <div class="src">Fonte: Tab. varredura de orçamento, Cap. 5</div>
+      <div class="src">Fonte: Tab. 5.9, Cap. 5</div>
     </section>
 
     <section id="s24" class="slide" data-composition-id="s24" data-start="230" data-duration="10" data-label="O veredito" data-width="1920" data-height="1080" data-track-index="0" data-no-timeline>
@@ -739,34 +739,33 @@
 
     <!-- ===================== RESERVA ===================== -->
 
-    <section id="r1" class="slide" data-composition-id="r1" data-start="270" data-duration="10" data-label="R1 Três regimes do E3′" data-width="1920" data-height="1080" data-track-index="0" data-no-timeline>
+    <section id="r1" class="slide" data-composition-id="r1" data-start="270" data-duration="10" data-label="R1 Por que lote 16" data-width="1920" data-height="1080" data-track-index="0" data-no-timeline>
       <nav class="rail"><span class="on">Reserva R1</span></nav>
-      <h2 class="claim">Os números do E3′ mudaram porque o regime mudou, e os três não se misturam</h2>
+      <h2 class="claim">O lote 128 sub-treinava todos os braços, e o E3 foi refeito com lote 16</h2>
       <div class="body" style="top: 300px">
         <table class="t" style="font-size: 34px">
-          <tr><th>Regime</th><th>Lote</th><th>Sementes</th><th>Avaliação</th><th style="text-align: left">Situação</th></tr>
-          <tr><td>original, jul/2026</td><td>16</td><td>42</td><td>20.092</td><td class="l">substituído</td></tr>
-          <tr><td>canônico, ago/2026</td><td>128</td><td>7, 42, 123</td><td>177.490</td><td class="l">sub-treinava: D com F1 0,368</td></tr>
-          <tr class="hl"><td>homogêneo</td><td>16</td><td>7, 42, 123</td><td>177.490</td><td class="l"><b>é o que a tese imprime</b></td></tr>
+          <tr><th>Lote de treino</th><th>Macro F1 do braço D</th><th style="text-align: left">Situação</th></tr>
+          <tr><td>128, configuração inicial</td><td>0,3684</td><td class="l">sub-treinava todos os braços</td></tr>
+          <tr class="hl"><td>16, regime homogêneo</td><td>0,459</td><td class="l"><b>é o que a tese imprime (Tabs. 5.8 e 5.9)</b></td></tr>
         </table>
+        <p style="margin-top: 48px; font-size: 32px; width: 1500px">Um teste de controle na mesma semente isolou o efeito do lote, e a varredura inteira foi reexecutada. O braço E tem duas sementes (7 e 42): a 123 não rodou nesse regime.</p>
       </div>
-      <div class="src">Fonte: Cap. 5, Tab. E3′ (artefatos _bs16v2)</div>
+      <div class="src">Fonte: Cap. 5, Tab. 5.8 e texto que a precede</div>
     </section>
 
     <section id="r2" class="slide" data-composition-id="r2" data-start="280" data-duration="10" data-label="R2 Ambientes" data-width="1920" data-height="1080" data-track-index="0" data-no-timeline>
       <nav class="rail"><span class="on">Reserva R2</span></nav>
-      <h2 class="claim">Cada experimento tem ambiente registrado, e onde falta registro isso está dito</h2>
+      <h2 class="claim">O tamanho de cada experimento foi escolhido para caber no hardware disponível</h2>
       <div class="body" style="top: 300px">
         <table class="t" style="font-family: var(--sans); font-size: 32px">
-          <tr><th>Experimento</th><th style="text-align: left">Ambiente</th></tr>
-          <tr><td>Pilares 1 e 2</td><td class="l">Jupyter local, Python 3.11, só CPU</td></tr>
-          <tr><td>Seleção, ruído e escala</td><td class="l">CPU de 4 núcleos, scikit-learn</td></tr>
-          <tr><td>Oráculos</td><td class="l">API remota; só a rede importa</td></tr>
-          <tr><td>E3′ canônico</td><td class="l">Kaggle, GPU Tesla T4</td></tr>
-          <tr class="hl"><td>E3′ homogêneo</td><td class="l">GPU sem registro de máquina; treino 8,8× mais rápido que na CPU</td></tr>
+          <tr><th>Experimento</th><th style="text-align: left">Onde e por quê</th></tr>
+          <tr><td>Pilares 1 e 2</td><td class="l">classificador leve (PVBin); estudo do repositório anterior, reexecutado na biblioteca</td></tr>
+          <tr><td>E1 e E4</td><td class="l">CPU: pool de 20 mil para as 104 células caberem</td></tr>
+          <tr><td>E0, oráculos</td><td class="l">APIs dos provedores; a vazão (3 e 18 requisições/min) moldou o desenho</td></tr>
+          <tr class="hl"><td>E3</td><td class="l">uma GPU: 5 braços e a varredura, por isso o pool de 50 mil</td></tr>
         </table>
       </div>
-      <div class="src">Fonte: levantamento de ambientes por experimento (docs/ambientes-por-experimento.md)</div>
+      <div class="src">Fonte: Cap. 3, Particionamento; Cap. 5, E0 e E1</div>
     </section>
 
     <section id="r3" class="slide" data-composition-id="r3" data-start="290" data-duration="10" data-label="R3 Instrumentação" data-width="1920" data-height="1080" data-track-index="0" data-no-timeline>
@@ -797,7 +796,7 @@
           <p style="font-size: 34px">Dentro do grupo, escolhe o texto que mais acrescenta termos ainda não cobertos, pesados pelo TF-IDF do grupo</p>
         </div>
       </div>
-      <div class="src">Fonte: Apêndice A3</div>
+      <div class="src">Fonte: Apêndice C</div>
     </section>
 
     <section id="r5" class="slide" data-composition-id="r5" data-start="310" data-duration="10" data-label="R5 Ablação de prompt" data-width="1920" data-height="1080" data-track-index="0" data-no-timeline>
@@ -811,7 +810,7 @@
         </table>
         <p class="muted" style="font-size: 30px; margin-top: 18px">gpt-4o-mini, 500 itens pareados por amostra, McNemar exato contra o v3. O <i>prompt</i> é variável do instrumento.</p>
       </div>
-      <div class="src">Fonte: Cap. 5, Tab. ablação de prompt</div>
+      <div class="src">Fonte: Tab. 5.4, Cap. 5</div>
     </section>
 
     <section id="r6" class="slide" data-composition-id="r6" data-start="320" data-duration="10" data-label="R6 Parada e liberação" data-width="1920" data-height="1080" data-track-index="0" data-no-timeline>
@@ -822,7 +821,7 @@
         <div class="col card green"><div class="label">Liberação</div>estagnou, atingiu o alvo e o IC de Wilson está acima do piso. Só então, uma medida no teste intocado</div>
         <div class="col card blue"><div class="label" style="color: var(--blue)">Deriva</div>vocabulário novo ou PSI &gt; 0,2; queda de confiança; amostra semanal de 200 itens com o oráculo Inicial</div>
       </div>
-      <div class="src">Fonte: Apêndice A7</div>
+      <div class="src">Fonte: Apêndice G</div>
     </section>
 
     <section id="r7" class="slide" data-composition-id="r7" data-start="330" data-duration="10" data-label="R7 LCE" data-width="1920" data-height="1080" data-track-index="0" data-no-timeline>
@@ -846,7 +845,7 @@
           </ul>
         </div>
       </div>
-      <div class="src">Fonte: Apêndice A1</div>
+      <div class="src">Fonte: Apêndice A</div>
     </section>
 
     <script>

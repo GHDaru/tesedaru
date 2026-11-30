@@ -3,7 +3,8 @@
 Mesma defesa da v3, refeita como `.pptx` com a skill
 [academic-pptx](https://github.com/Gabberflast/academic-pptx-skill) por cima da skill de
 PPTX da Anthropic. A v3 (HyperFrames, em `../v3/`) continua intacta; esta é outra versão,
-para comparar.
+para comparar. A referência é a tese entregue à banca (`tese daru.pdf`, idêntica à release
+`pdf-latest`): título, números e fontes seguem esse PDF.
 
 ## O que a skill acadêmica mudou
 
@@ -16,7 +17,7 @@ para comparar.
 | Trilha de seções em deck com mais de 15 slides | trilha discreta no topo |
 | Conclusões como último slide principal, com contato | slide 26, fica na tela durante as perguntas |
 | Slide de referências | slide 27, só com obras citadas nos slides |
-| Apêndice rotulado para as perguntas | Apêndices A a G (as reservas R1 a R7 da v3) |
+| Apêndice rotulado para as perguntas | Reservas R1 a R7, as mesmas da v3. Não se chamam "Apêndice A a G" para não confundir com os apêndices da tese |
 | Marcar o que cortar se faltar tempo | slides 3, 13, 16 e 17 têm "pode cortar" no rodapé |
 
 São 26 slides para 47 minutos de fala. Cada nota do apresentador começa com o tempo do

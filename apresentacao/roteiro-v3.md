@@ -67,7 +67,7 @@ avaliação em 20 mil itens.
 
 | # | Slide | A mensagem em uma frase | Conteúdo e números | Fonte na tese | Tempo |
 |---|---|---|---|---|---|
-| 20 | O desenho do E3′ | Um juiz forte, fora do laço, separa as causas | BERTimbau treinado uma vez por braço; braços A (pipeline real), B (mesmos itens, gabarito), C (aleatório), E (15 mil por entropia), D (régua, *pool* inteiro); 3 sementes; avaliação nos 177.490; o lote 16 é achado: no braço D o Macro F1 subiu de 0,368 para 0,459 | Cap. 5 `sec:res-e3p` (l.546-566) | 2:00 |
+| 20 | O desenho do E3 | Um juiz forte, fora do laço, separa as causas | BERTimbau treinado uma vez por braço; braços A (pipeline real), B (mesmos itens, gabarito), C (aleatório), E (15 mil por entropia), D (régua, *pool* inteiro); 3 sementes; avaliação nos 177.490; o lote 16 é achado: no braço D o Macro F1 subiu de 0,368 para 0,459 | Cap. 5 `sec:res-e3p` (l.546-566) | 2:00 |
 | 21 | O que o ciclo executado entregou | Na configuração executada, a hipótese não se confirma | tabela A a E: A 0,705 contra critério de 0,843, com 11.936 rótulos (5,2% da população); D 0,887 / 0,459 | `tab:e3p` (Cap. 5 l.567) | 1:30 |
 | 22 | Decomposição | O gargalo é a parada, não o oráculo nem a seleção | A contra B: ruído custa 7,2 p.p. de acurácia e empata em Macro F1 (0,297 contra 0,299); B contra C: seleção ganha Macro F1 e cobertura (634 contra 525 classes); E com 15 mil sobe a 0,822; a parada do leve é *proxy* ruim para o forte | Cap. 5 l.600-640 | 2:30 |
 | 23 | Varredura de orçamento | O critério cabe no teto, com folga | tabela final: acurácia cruza em 20 mil (8,6%) nas três sementes; Macro F1 cruza em 30 mil (13,0%) nas três; E35 à frente de D nas duas métricas, na média; achado *post hoc* com rótulos de gabarito, dito no slide | `tab:e3p-sweep` (Cap. 5 l.655-680) | 3:00 |
@@ -87,13 +87,13 @@ avaliação em 20 mil itens.
 
 | | Slide | Para qual pergunta |
 |---|---|---|
-| R1 | Os três regimes do E3′ | "Por que os números mudaram desde a qualificação?" Original, canônico e homogêneo, e por que não se misturam |
-| R2 | Ambientes de execução | "Onde isso rodou?" Tabela de `docs/ambientes-por-experimento.md` (branch `local/ambientes-por-experimento`) |
+| R1 | Por que lote 16 | O lote 128 sub-treinava; teste de controle e varredura refeita (Cap. 5, Tab. 5.8) |
+| R2 | Onde rodou | "Onde isso rodou?" Só o que a tese registra: CPU no E1 e E4, APIs no E0, uma GPU no E3 |
 | R3 | Instrumentação estatística | Wilson, McNemar, Wilcoxon, *bootstrap* pareado, e por que 8 sementes |
-| R4 | DRI-SL em detalhe | o algoritmo passo a passo (Apêndice A3) |
+| R4 | DRI-SL em detalhe | o algoritmo passo a passo (Apêndice C) |
 | R5 | Ablação de *prompt* | regras derivadas do erro ajudam o modelo fraco e atrapalham na S-strat |
-| R6 | Parada, liberação e deriva | o desenho do Apêndice A7 |
-| R7 | LCE | definição e posição frente à ALC (Apêndice A1) |
+| R6 | Parada, liberação e deriva | o desenho do Apêndice G |
+| R7 | LCE | definição e posição frente à ALC (Apêndice A) |
 
 ## Se a banca fechar 45 min
 

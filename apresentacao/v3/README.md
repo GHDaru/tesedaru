@@ -1,6 +1,8 @@
 # Defesa, v3
 
-Deck da defesa feito com a HyperFrames (HTML apresentado ao vivo). São 27 slides em
+Deck da defesa feito com a HyperFrames (HTML apresentado ao vivo). A referência é a tese
+entregue à banca (`tese daru.pdf`, idêntica à release `pdf-latest`): o título da capa, os
+números e as fontes seguem esse PDF, com tabelas e apêndices pela numeração dele. São 27 slides em
 48 minutos de fala e 7 de reserva para as perguntas. O roteiro que o originou está em
 `../roteiro-v3.md`, e todo número no slide traz no rodapé a tabela ou a seção da tese
 de onde saiu.
@@ -33,7 +35,7 @@ exato de onde se saiu.
 
 | Reserva | Pergunta | Botão aparece no slide |
 |---|---|---|
-| R1 | Por que os números do E3′ mudaram? | 21 |
+| R1 | Por que o E3 usa lote 16? | 21 |
 | R2 | Onde cada experimento rodou? | 20 |
 | R3 | Por que esses testes estatísticos? | 9 |
 | R4 | Como o DRI-SL funciona? | 12 |
